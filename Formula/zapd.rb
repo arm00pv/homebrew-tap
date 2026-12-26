@@ -1,20 +1,20 @@
 class Zapd < Formula
   desc "Universal Block-Parallel Speculative Decoder + ctxir Context IR + Auto-Healing Proxy (Native Blood)"
   homepage "https://github.com/arm00pv/zapd"
-  version "0.9.0"
+  version "1.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/arm00pv/zapd/releases/download/v0.9.0/zapd-v0.9.0-macos-arm64.tar.gz"
-      sha256 "82201cfa352cbd37940fd88b100641319e2596b68bdc0942b7d70b097e092b3f"
+      url "https://github.com/arm00pv/zapd/releases/download/v1.0.0/zapd-v1.0.0-macos-arm64.tar.gz"
+      sha256 "3bc53ef5cf3d8ed2d6a0eec4d687ce8ab84a9874942e4406e34a79d1ac26c8fe"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arm00pv/zapd/releases/download/v0.9.0/zapd-v0.9.0-linux-x86_64.tar.gz"
-      sha256 "bd70e748d5fb915c0c722a8749a6317c8c4ea7344ec9ab96a5cdeb468acada9e"
+      url "https://github.com/arm00pv/zapd/releases/download/v1.0.0/zapd-v1.0.0-linux-x86_64.tar.gz"
+      sha256 "3e72cc219afbbf7968b1e925db30a9a5d01794511bc4d4442c228ed7d3a3c40d"
     end
   end
 
@@ -26,6 +26,6 @@ class Zapd < Formula
   end
 
   test do
-    assert_match "0.9.0", shell_output("#{bin}/zapd version")
+    assert_match "1.0.0", shell_output("#{bin}/zapd version")
   end
 end
