@@ -1,32 +1,26 @@
-﻿class Zapd < Formula
-  desc "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & Guarded VaultIR+CageMCP Proxy (Native Blood)"
+class Zapd < Formula
+  desc "Universal Block-Parallel Speculative Decoder + 5-Pillar BloodStack Proxy (Native Blood)"
   homepage "https://github.com/arm00pv/zapd"
-  version "1.5.2"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_macos do
-    on_arm do
-      url "https://github.com/arm00pv/zapd/releases/download/v1.5.2/zapd-v1.5.2-macos-arm64.tar.gz"
-      sha256 "b24fe36d173ea9e26083b112932cd330e9627d9e432c0cd3f4016e70e85e89cb"
-    end
+    url "https://github.com/arm00pv/zapd/releases/download/v1.7.0/zapd-v1.7.0-macos-arm64.tar.gz"
+    sha256 "32049e54af7b4b200ff47fab482f14ecc1a3c9677d9a0057676acdc0c10cce9c"
   end
 
   on_linux do
-    on_intel do
-      url "https://github.com/arm00pv/zapd/releases/download/v1.5.2/zapd-v1.5.2-linux-x86_64.tar.gz"
-      sha256 "18f4fab6733d4af5637afb2a8103dc4df435c18339427e298097b2813f8126b1"
-    end
+    url "https://github.com/arm00pv/zapd/releases/download/v1.7.0/zapd-v1.7.0-linux-x86_64.tar.gz"
+    sha256 "9347e5f3adf808f175339cc6f57691e0dc7eb557872a3627ac1af60f28bf8cf4"
   end
 
   def install
     bin.install "zapd"
-    lib.install "libzapd.dylib" if File.exist?("libzapd.dylib")
-    lib.install "libzapd.so" if File.exist?("libzapd.so")
+    lib.install Dir["libzapd.*"] unless Dir["libzapd.*"].empty?
     include.install "zapd.h" if File.exist?("zapd.h")
   end
 
   test do
-    assert_match "zapd", shell_output("#{bin}/zapd version")
+    assert_match "1.7.0", shell_output("#{bin}/zapd version")
   end
 end
-
