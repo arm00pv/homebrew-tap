@@ -1,21 +1,21 @@
 class Pulsenet < Formula
-  desc "Hybrid 1.58-bit Liquid-Delta AI, Learned Neural FSQ Codecs & Persistent .pstate Online Memory"
+  desc "BloodTok Subword BPE + Hybrid 1.58-bit Liquid-Delta AI, Learned FSQ Codecs & Persistent .pstate"
   homepage "https://github.com/arm00pv/pulsenet"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/arm00pv/pulsenet/releases/download/v0.6.0/pulsenet-v0.6.0-macos-arm64.tar.gz"
-    sha256 "3519f16d21f228d5030b0c60e8c2a9f69df43a2edb714c52ff464fe3862e137b"
+    url "https://github.com/arm00pv/pulsenet/releases/download/v0.7.0/pulsenet-v0.7.0-macos-arm64.tar.gz"
+    sha256 "fe21576f902a378ad60962cbcbef3359d4447362be24e17bfbbf5367387cde47"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/arm00pv/pulsenet/releases/download/v0.6.0/pulsenet-v0.6.0-linux-arm64.tar.gz"
-      sha256 "e3444226e5a2c3a93f85fc938fd03bb3a88d8558fef583c9ad46b243c2534e09"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v0.7.0/pulsenet-v0.7.0-linux-arm64.tar.gz"
+      sha256 "24c8a3bbb934b5aedbcccb294425637b1fd08c15769a9ca894c9a734cb9ea2f3"
     else
-      url "https://github.com/arm00pv/pulsenet/releases/download/v0.6.0/pulsenet-v0.6.0-linux-x86_64.tar.gz"
-      sha256 "295c6b6f62bc1f1b237bf0f8308d8064a43f26b26024476fc179687a6166b292"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v0.7.0/pulsenet-v0.7.0-linux-x86_64.tar.gz"
+      sha256 "164576d50517d00022a313ae88976466c4a46df21d55ecbb03099962b56870bd"
     end
   end
 
@@ -26,6 +26,6 @@ class Pulsenet < Formula
   end
 
   test do
-    assert_match "0.6.0", shell_output("#{bin}/pulsenet version")
+    assert_match "0.7.0", shell_output("#{bin}/pulsenet version")
   end
 end
