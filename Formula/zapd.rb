@@ -29,3 +29,4 @@
     assert_match "zapd", shell_output("#{bin}/zapd version")
   end
 end
+

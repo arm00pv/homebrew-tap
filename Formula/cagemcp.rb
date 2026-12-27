@@ -29,3 +29,4 @@
     assert_match "cagemcp", shell_output("#{bin}/cagemcp version")
   end
 end
+
