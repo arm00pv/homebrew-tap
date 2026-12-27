@@ -1,20 +1,20 @@
 ﻿class Cagemcp < Formula
-  desc "Capability-Verified MCP Tool Firewall, Zero-Regex Secret Redactor & BLAKE3 Audit Proxy (Native Blood)"
+  desc "Capability-Verified MCP Tool Firewall, Zero-Regex Secret Redactor & BLAKE3 .b3log Audit Proxy (Native Blood)"
   homepage "https://github.com/arm00pv/cagemcp"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/arm00pv/cagemcp/releases/download/v0.1.0/cagemcp-v0.1.0-macos-arm64.tar.gz"
-      sha256 "32c0067ca830eff86f7477e5ef8d4e97f42b6d2d2edc192995a76f0e291e88aa"
+      url "https://github.com/arm00pv/cagemcp/releases/download/v0.2.0/cagemcp-v0.2.0-macos-arm64.tar.gz"
+      sha256 "1d451844ebb88b7ce95105a2b6667febef2edf662858fd08b7da35ce86b8fda3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arm00pv/cagemcp/releases/download/v0.1.0/cagemcp-v0.1.0-linux-x86_64.tar.gz"
-      sha256 "28fd26c3229f44a56a7351eb0f27a6ca570971acc5714d3f392254c75c4561c6"
+      url "https://github.com/arm00pv/cagemcp/releases/download/v0.2.0/cagemcp-v0.2.0-linux-x86_64.tar.gz"
+      sha256 "ba19290fecdd07b0aeb22d7ae244c0ee2bb49591801bdb268f6f0d3c0ef2e701"
     end
   end
 

@@ -1,20 +1,20 @@
 ﻿class Zapd < Formula
-  desc "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & VaultIR Auto-RAG Proxy (Native Blood)"
+  desc "Universal Block-Parallel Speculative Decoder, ctxir 5-Strata Compiler & Guarded VaultIR+CageMCP Proxy (Native Blood)"
   homepage "https://github.com/arm00pv/zapd"
-  version "1.5.0"
+  version "1.5.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/arm00pv/zapd/releases/download/v1.5.0/zapd-v1.5.0-macos-arm64.tar.gz"
-      sha256 "6464ef38a78ee1a6c53c0c035a58747135f5e023220f7e4750fec4cab9ef074e"
+      url "https://github.com/arm00pv/zapd/releases/download/v1.5.2/zapd-v1.5.2-macos-arm64.tar.gz"
+      sha256 "b24fe36d173ea9e26083b112932cd330e9627d9e432c0cd3f4016e70e85e89cb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arm00pv/zapd/releases/download/v1.5.0/zapd-v1.5.0-linux-x86_64.tar.gz"
-      sha256 "47c2a92dd196862e082afd1ab05e4db4b5e89637aa276a107a129b480dec9d2e"
+      url "https://github.com/arm00pv/zapd/releases/download/v1.5.2/zapd-v1.5.2-linux-x86_64.tar.gz"
+      sha256 "18f4fab6733d4af5637afb2a8103dc4df435c18339427e298097b2813f8126b1"
     end
   end
 
