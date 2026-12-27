@@ -1,20 +1,20 @@
 class Vaultir < Formula
-  desc "Zero-Dependency Hybrid Vector (int8) + BM25 + Typed Temporal Graph-RAG Memory Engine + MCP Server (Native Blood)"
+  desc "Zero-Dependency Hybrid Vector (4x-Unrolled int8) + BM25 + Auto-Triple Temporal Graph-RAG + MRL Client + MCP Server (Native Blood)"
   homepage "https://github.com/arm00pv/vaultir"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/arm00pv/vaultir/releases/download/v0.3.0/vaultir-v0.3.0-macos-arm64.tar.gz"
-      sha256 "7479c9ae1d2d4023e2f41bf91b9d1abd53740f6aa0cfc76ec24e983565458a46"
+      url "https://github.com/arm00pv/vaultir/releases/download/v0.4.0/vaultir-v0.4.0-macos-arm64.tar.gz"
+      sha256 "6ed3a3e4c5e06e5a1cb5295f9772a967851a885e88e4397a20f699cff86b61b4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arm00pv/vaultir/releases/download/v0.3.0/vaultir-v0.3.0-linux-x86_64.tar.gz"
-      sha256 "37ab03883b1435b3b22d545ec3f9869605a44f146db21622772b5a849c2faaf1"
+      url "https://github.com/arm00pv/vaultir/releases/download/v0.4.0/vaultir-v0.4.0-linux-x86_64.tar.gz"
+      sha256 "38eb3f82e30d95f3c864d192b80353229dc3a6058d8347229fd54f568aea2f12"
     end
   end
 
@@ -26,6 +26,6 @@ class Vaultir < Formula
   end
 
   test do
-    assert_match "0.3.0", shell_output("#{bin}/vaultir version")
+    assert_match "0.4.0", shell_output("#{bin}/vaultir version")
   end
 end
