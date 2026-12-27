@@ -1,21 +1,21 @@
 class Pulsenet < Formula
-  desc "OpenAI-Compatible 1.58-bit Non-Transformer Specialist Family (/v1/chat/completions + /v1/embeddings + 8-Band Spectral FSQ)"
+  desc "5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family (MRL /v1/embeddings + /v1/chat/completions + Spectral FSQ)"
   homepage "https://github.com/arm00pv/pulsenet"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/arm00pv/pulsenet/releases/download/v1.0.0/pulsenet-v1.0.0-macos-arm64.tar.gz"
-    sha256 "f9bd03bb7a25372c2b86471eeaca3dfd6b8ab1b4566f0d1ec644e02774d81fdf"
+    url "https://github.com/arm00pv/pulsenet/releases/download/v1.1.0/pulsenet-v1.1.0-macos-arm64.tar.gz"
+    sha256 "71f9416ad62f906ebfe6f4b1f015056371baf3d06d5da9261af253affd6bd9fa"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/arm00pv/pulsenet/releases/download/v1.0.0/pulsenet-v1.0.0-linux-arm64.tar.gz"
-      sha256 "945c306a77757690698cf6545ecad71c64bc01f6becfa3379becf4cb5d03c8ab"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v1.1.0/pulsenet-v1.1.0-linux-arm64.tar.gz"
+      sha256 "e59884163a8593e04cddd2473901ead1935867c8cba87cdaa44c1a3bef58a86b"
     else
-      url "https://github.com/arm00pv/pulsenet/releases/download/v1.0.0/pulsenet-v1.0.0-linux-x86_64.tar.gz"
-      sha256 "6d4241abb441c278c011351784ff14d94ca56d52f5ad5ba34cd66e508765ca3d"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v1.1.0/pulsenet-v1.1.0-linux-x86_64.tar.gz"
+      sha256 "e6d5b804b67cb48a112f2aadfc5103a090ef3be26ff8c4780942542f74a18e45"
     end
   end
 
@@ -26,6 +26,6 @@ class Pulsenet < Formula
   end
 
   test do
-    assert_match "1.0.0", shell_output("#{bin}/pulsenet version")
+    assert_match "1.1.0", shell_output("#{bin}/pulsenet version")
   end
 end
