@@ -1,35 +1,31 @@
-﻿class Pulsenet < Formula
-  desc "Multi-Head 1.58-bit Ternary Liquid-Delta State-Space (Tri-LDS v2) Non-Transformer AI (Native Blood)"
+class Pulsenet < Formula
+  desc "Multimodal 1.58-bit Ternary Liquid-Delta Non-Transformer AI Architecture & Native Blood FSQ Codecs"
   homepage "https://github.com/arm00pv/pulsenet"
-  version "0.2.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
-    on_arm do
-      url "https://github.com/arm00pv/pulsenet/releases/download/v0.2.0/pulsenet-v0.2.0-macos-arm64.tar.gz"
-      sha256 "19de8dbbf2ec1a3a8b861a6746e71829c4b6d35e49b7ee3101df8788cfc45b35"
-    end
+    url "https://github.com/arm00pv/pulsenet/releases/download/v0.4.0/pulsenet-v0.4.0-macos-arm64.tar.gz"
+    sha256 "2c1e768e99c9614f1b0eb292b17b205142338a63ebe4a49c1f8af96b82c50b79"
   end
 
   on_linux do
-    on_intel do
-      url "https://github.com/arm00pv/pulsenet/releases/download/v0.2.0/pulsenet-v0.2.0-linux-x86_64.tar.gz"
-      sha256 "7b94c236a6f65c2d8c59d19f7f66f8bb3f70d987a09fb434011a17bad91d8c69"
-    end
-    on_arm do
-      url "https://github.com/arm00pv/pulsenet/releases/download/v0.2.0/pulsenet-v0.2.0-linux-arm64.tar.gz"
-      sha256 "478227ccf95cf9d3e533d10e7d600d402a01c86277883606da12357324c34971"
+    if Hardware::CPU.arm?
+      url "https://github.com/arm00pv/pulsenet/releases/download/v0.4.0/pulsenet-v0.4.0-linux-arm64.tar.gz"
+      sha256 "d1e48553d562fe85556e2d3fbd272538e8468ab2bad920302322b51df2811f10"
+    else
+      url "https://github.com/arm00pv/pulsenet/releases/download/v0.4.0/pulsenet-v0.4.0-linux-x86_64.tar.gz"
+      sha256 "2dc323ba40aff5a7fc7a51a43685207eebfca67485ae2bf8d3db5adcf89da684"
     end
   end
 
   def install
     bin.install "pulsenet"
-    lib.install "libpulsenet.dylib" if File.exist?("libpulsenet.dylib")
-    lib.install "libpulsenet.so" if File.exist?("libpulsenet.so")
+    lib.install Dir["libpulsenet.*"] unless Dir["libpulsenet.*"].empty?
     include.install "pulsenet.h" if File.exist?("pulsenet.h")
   end
 
   test do
-    assert_match "pulsenet", shell_output("#{bin}/pulsenet version")
+    assert_match "0.4.0", shell_output("#{bin}/pulsenet version")
   end
 end
