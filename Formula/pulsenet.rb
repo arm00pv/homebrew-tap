@@ -1,21 +1,21 @@
 class Pulsenet < Formula
   desc "Pure-Blood .pnet v3 -> .onnx Converter + Bi-Pulse + 5.5x Pure-Blood 1.58-bit Non-Transformer Specialist Family + Bundled AVX2/NEON pulsenet-edge --serve"
   homepage "https://github.com/arm00pv/pulsenet"
-  version "1.5.0"
+  version "1.6.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/arm00pv/pulsenet/releases/download/v1.5.0/pulsenet-v1.5.0-macos-arm64.tar.gz"
-    sha256 "3638b86296cb54a797d0f006acba20eb4e601569f31d74fc071546c6064b9583"
+    url "https://github.com/arm00pv/pulsenet/releases/download/v1.6.0/pulsenet-v1.6.0-macos-arm64.tar.gz"
+    sha256 "44cfdad976a58d1819c4585fa8afc7da56fe708d055ba68d86b2b9eec233d4c7"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/arm00pv/pulsenet/releases/download/v1.5.0/pulsenet-v1.5.0-linux-arm64.tar.gz"
-      sha256 "130c6a5c38ab17db5214a6a0526cf8a01c42bc49f1ad7e1314af941f27e145a6"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v1.6.0/pulsenet-v1.6.0-linux-arm64.tar.gz"
+      sha256 "3e89350cf859897bfc96726d964210e3e0453e580c64f82b079a8487b0f14d3d"
     else
-      url "https://github.com/arm00pv/pulsenet/releases/download/v1.5.0/pulsenet-v1.5.0-linux-x86_64.tar.gz"
-      sha256 "9711064a83db2f77f0e319d107b98b747f0cf2fa22f51a033c8aace009c56718"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v1.6.0/pulsenet-v1.6.0-linux-x86_64.tar.gz"
+      sha256 "41c1a4efda45c8e324407616cb39cd8e2b8a13237106765aec91642730f54ae8"
     end
   end
 
@@ -27,6 +27,6 @@ class Pulsenet < Formula
   end
 
   test do
-    assert_match "1.5.0", shell_output("#{bin}/pulsenet version")
+    assert_match "1.6.0", shell_output("#{bin}/pulsenet version")
   end
 end
