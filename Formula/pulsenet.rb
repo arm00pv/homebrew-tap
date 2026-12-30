@@ -1,21 +1,21 @@
 class Pulsenet < Formula
-  desc "PulseNet: Bi-Head Tri-LDS v4 + Full-Sequence ONNX Scan + Batched Array MRL Embeddings + Vocab Transfer + O(1) BPE AVX2/NEON pulsenet-edge"
+  desc "PulseNet: Bi-Head Tri-LDS v4 + Pure-Blood depth-expand (L->2L) + ONNX Scan + Batched Array MRL Embeddings + Vocab Transfer + O(1) BPE AVX2/NEON pulsenet-edge"
   homepage "https://github.com/arm00pv/pulsenet"
-  version "1.7.2"
+  version "1.7.3"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/arm00pv/pulsenet/releases/download/v1.7.2/pulsenet-v1.7.2-macos-arm64.tar.gz"
-    sha256 "978f96ea5ba396609a0643b011555e93691333578b67909b6afc4f60dfec907d"
+    url "https://github.com/arm00pv/pulsenet/releases/download/v1.7.3/pulsenet-v1.7.3-macos-arm64.tar.gz"
+    sha256 "f6169a33af66b0fcd47b70b92e7af06aa628f28b97dfc8e6741cd2fc31ea0bdd"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/arm00pv/pulsenet/releases/download/v1.7.2/pulsenet-v1.7.2-linux-arm64.tar.gz"
-      sha256 "e4d291f135dcadfd168ecabc6b361bbd2347ffbd141da829a742a226048bf886"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v1.7.3/pulsenet-v1.7.3-linux-arm64.tar.gz"
+      sha256 "4285bd096b5b01bfde1a8e4b1ec4bd290e694fe99670f208479504fb5407645b"
     else
-      url "https://github.com/arm00pv/pulsenet/releases/download/v1.7.2/pulsenet-v1.7.2-linux-x86_64.tar.gz"
-      sha256 "9eec0b757ac512912d1310c4077ff4bb29d3a31d862892d2daee02fa6e2e2302"
+      url "https://github.com/arm00pv/pulsenet/releases/download/v1.7.3/pulsenet-v1.7.3-linux-x86_64.tar.gz"
+      sha256 "fbd55109c6769d657d4e1a2c6b4a2587db4b7dba540ae5b6c0ac92e7735c4865"
     end
   end
 
@@ -27,6 +27,6 @@ class Pulsenet < Formula
   end
 
   test do
-    assert_match "1.7.2", shell_output("#{bin}/pulsenet version")
+    assert_match "1.7.3", shell_output("#{bin}/pulsenet version")
   end
 end
