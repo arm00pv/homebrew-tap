@@ -1,20 +1,20 @@
 class Vaultir < Formula
-  desc "Zero-Dependency Neural-Priority Z-Score Hybrid (4x-Unrolled int8 + BM25, 64.22 BEIR SciFact) + Auto-Triple Temporal Graph-RAG + MRL + MCP Server (Native Blood)"
+  desc "Zero-Dependency Neural-Priority Z-Score Hybrid (4x-Unrolled int8 + BM25) + 16-Chunk Batched MRL Indexer + Auto-Triple Temporal Graph-RAG + MCP Server (Native Blood)"
   homepage "https://github.com/arm00pv/vaultir"
-  version "0.6.0"
+  version "0.6.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/arm00pv/vaultir/releases/download/v0.6.0/vaultir-v0.6.0-macos-arm64.tar.gz"
-      sha256 "fead91f9fc39fae09aae0bb9ca4a842fbd63087387203778964a6383c58f1f12"
+      url "https://github.com/arm00pv/vaultir/releases/download/v0.6.1/vaultir-v0.6.1-macos-arm64.tar.gz"
+      sha256 "d0bee2a0a3b20ddfb00a179072581f7699ccabd440650aa83de89311f0cfa75d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arm00pv/vaultir/releases/download/v0.6.0/vaultir-v0.6.0-linux-x86_64.tar.gz"
-      sha256 "9c849ecb430fafb3971da22c5c15518ca35cee340924e1739235fc02fa790cc5"
+      url "https://github.com/arm00pv/vaultir/releases/download/v0.6.1/vaultir-v0.6.1-linux-x86_64.tar.gz"
+      sha256 "9d4f476aabf57d5244bfcdc6bad8f476c602e85ed65456f6d950dd17d4dcde7d"
     end
   end
 
@@ -26,6 +26,6 @@ class Vaultir < Formula
   end
 
   test do
-    assert_match "0.6.0", shell_output("#{bin}/vaultir version")
+    assert_match "0.6.1", shell_output("#{bin}/vaultir version")
   end
 end
